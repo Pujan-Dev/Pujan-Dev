@@ -159,3 +159,5 @@ DevOps      →  Docker · Linux · Git
   <b>Building cool stuff in Nepal ☕</b><br>
   <i>If you made it this far, drop a star ⭐</i>
 </p>
+
+[![Pujan-Dev's GitHub stats](https://gitshine.com/card/Pujan-Dev)](https://gitshine.com/stats/Pujan-Dev)
